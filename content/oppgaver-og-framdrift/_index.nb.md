@@ -3,7 +3,7 @@ id: 57854502-197b-4ced-8316-e51906b3a5f8
 title: "Oppgaver og framdrift"
 linkTitle: "Oppgaver og framdrift"
 weight: 15
-lastmod: 2026-12-02T01:49:36+01:00
+lastmod: 2026-12-02T02:27:17+01:00
 last_editor: Erik Hagen
 
 ---
