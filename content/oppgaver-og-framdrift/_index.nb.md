@@ -3,6 +3,9 @@ id: 57854502-197b-4ced-8316-e51906b3a5f8
 title: "Oppgaver og framdrift"
 linkTitle: "Oppgaver og framdrift"
 weight: 15
+lastmod: 2026-12-02T01:49:36+01:00
+last_editor: Erik Hagen
+
 ---
 
 Oppgavene i pilot 9 ligger som issues i [samt-bu-pilot-9](https://github.com/samt-x/samt-bu-pilot-9/issues) og på brettet [SAMT-BU Pilot 9 – Analysedata](https://github.com/orgs/samt-x/projects/24) (Project 24). Denne siden viser hvor arbeidet står.

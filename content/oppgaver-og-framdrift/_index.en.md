@@ -3,6 +3,9 @@ id: 57854502-197b-4ced-8316-e51906b3a5f8
 title: "Tasks and progress"
 linkTitle: "Tasks and progress"
 weight: 15
+lastmod: 2026-12-02T01:49:36+01:00
+last_editor: Erik Hagen
+
 ---
 
 The tasks of pilot 9 are issues in [samt-bu-pilot-9](https://github.com/samt-x/samt-bu-pilot-9/issues) and on the board [SAMT-BU Pilot 9 – Analysedata](https://github.com/orgs/samt-x/projects/24) (Project 24). This page shows where the work stands.
